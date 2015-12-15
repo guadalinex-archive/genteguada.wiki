@@ -6,7 +6,7 @@
 * [3 Guia para el Jugador](#Guia para el Jugador)
 * [4 Juego](#Juego)
  
-<a href="Genteguada"/>
+<a name="Genteguada"/>
 GenteGuada 
 =
  
@@ -21,7 +21,7 @@ También puedes [probar](https://github.com/junta-de-andalucia/genteguada/wiki/p
 
 Si tienes alguna duda, [consúltanos](http://www.guadalinex.org/contacto)
 
-<a href="Desarrollo"/>
+<a name="Desarrollo"/>
 Desarrollo
 =
  [[Image:500px-Gg_1.png|Ejemplo de habitación]] 
@@ -35,13 +35,13 @@ Desarrollo
 * [Montando un servidor](https://github.com/junta-de-andalucia/genteguada/wiki/genteguada/montandoUnServidor)
 * [Directorios GenteGuada](https://github.com/junta-de-andalucia/genteguada/wiki/genteguada/genteguada)
 
-<a href="Guia para el Jugador"/> 
+<a name="Guia para el Jugador"/> 
 Guia para el Jugador
 =
  
 * [Guía del Juego](https://github.com/junta-de-andalucia/genteguada/wiki/genteguada/guiaJuego)
 
-<a href="Juego"/>  
+<a name="Juego"/>  
 Juego 
 =
  
