@@ -19,7 +19,6 @@ Tabla de contenidos
 * [11 Base de datos] (#BaseDeDatos)
 * [12 Interfaz de usuario] (#InterfazUsuario)
 * [13 Test en base a los requisitos solicitados por el cliente] (#Test)
-* [14 Pantallazos] (#Pantallazos)
  
 <a name="Bateria"/>
 Batería de test para motores gráficos
