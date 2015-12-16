@@ -1,9 +1,7 @@
 
-**Este es el primero de los test que hemos completado de los motores gráficos y de los clientes y servidores candidatos a ser la base del juego Hemos instalado en nuestro servidor OpenSim y estamos testeándolo de manera extensiva.**
+** Tercer motor grafico y cliente/servidor analizado como candidato para la base del juego.**
 
-
-<br>
-
+ 
 Tabla de contenidos
 ==
 
@@ -25,37 +23,32 @@ Tabla de contenidos
 <a name="Bateria"/>
 Batería de test para motores gráficos
 =
-<a name="Observaciones"/> 
+ <a name="Observaciones"/>
 Observaciones
 =
  
 **Nombre del Motor**
-- SecondLife Linux Client
-- OpenSim (Server)
-- Cliente de Second Life adaptado a Linux
-- Servidor Open Source
-**Tipo (Isométrico / 3D)**
-3D
+PlaneShift Tipo (isométrico / 3D)3D
 
-<a name="Cliente"/>  
+ <a name="Cliente"/> 
 Cliente
 =
  
 **Requisitos mínimos**
-Procesador: 800 Mhz, RAM: 256 MB, Conexión a Internet de banda ancha, Vídeo: nVidia GeForce 2, GeForce 4mx, ATI Radeon 8500, 9250 MB
+Linux (2.6 kernel, glibc 2.4), T.Grafica acel. 3D Geforce 4 o superior, CPU de 1.5 GHz, 1 GB de RAM, 1 GB de HD, Conexión de banda ancha
 
 
 **¿Necesita la instalación de librerías adicionales o configuración específica?**
 No.
 
-<a name="Servidor"/> 
+ <a name="Servidor"/> 
 Servidor
 =
  
 **Requisitos mínimos**
-Mono &gt;= 1.2.3.1, Nant &gt;= 0.85, sqlite3, Servidor MySQL
+Linux (2.6 kernel, glibc 2.4), CPU de 2.66 GHz, 1GB de RAM, 80 MB de HD; Jam, Cal3D, Crystal Space, Crystal Entity Layer, MySQL 5.0, WordNet 2.1
 
-<a name="Pruebas"/>  
+  <a name="Pruebas"/>
 Pruebas de carga del servidor
 =
  
@@ -74,68 +67,68 @@ No limitado.
 **Máximo número de mundos simultáneos**
 No limitado.
 
-<a name="Grafico"/>  
+ <a name="Grafico"/> 
 Gráfico
 =
  
 **Animación personajes (huesos o keyframes)**
-Huesos
+3D
 
-<a name="Fisica"/> 
+ <a name="Fisica"/> 
 Física
 =
  
 **¿Posee detección de colisiones?**
-Si, 4 motores disponibles.
+Si.
 
 
 **¿Posee sistema de partículas?**
-No. Debe ser programado mediante script.
+Si.
 
-<a name="Entrada/Salida"/>  
+  <a name="Entrada/Salida"/>
 Entrada/salida
 =
  
 **¿Uso de teclado?**
-Movimiento y chat.
+Si.
 
 
 **¿Uso de ratón?**
-Menús y menú contextual.
+Si.
 
 
 **¿Uso de comandos?**
-- Cliente: Los propios de SL, limitados por el servidor.
-- Servidor: Los propios del servidor de SL.
+Si.
 
-<a name="Sonido"/> 
+ <a name="Sonido"/> 
 Sonido
 =
  
 **Formato de audio utilizado**
-No especificado.
+Ogg.
 
  <a name="Red"/> 
 Red
 =
  
 **Puerto utilizado**
-- Servidor: TCP/8000-8005; UDP+TCP/9000,9001
+UDP 7777
 
-<a name="BaseDeDatos"/> 
+ <a name="BaseDeDatos"/> 
 Base de datos
 =
  
 **Base de datos utilizada**
-MySQL
+MySQL 5.0
 
-<a name="InterfazUsuario"/>  
-Interfaz de usuario =
+ <a name="InterfazUsuario"/> 
+Interfaz de usuario
+=
  
 **Lenguaje de script utilizado**
-Linden Script Language (LSL), formato propio de Second Life.
+Lenguaje propio.
 
-<a name="Test"/>  
+ <a name="Test"/> 
 Test en base a los requisitos solicitados por el cliente
 =
  
@@ -159,7 +152,7 @@ Si.
 
 
 **¿Se pueden apilar objetos?**
-Si.
+En el inventario si, pero no en el mundo.
 
 
 **¿Se pueden recoger objetos?**
@@ -167,7 +160,7 @@ Si.
 
 
 **¿De qué forma se almacenan los objetos recogidos?**
-En tablas en MySQL.
+Base de datos MySQL en el servidor.
 
 
 **¿Pueden intercambiar objetos los jugadores?**
@@ -175,7 +168,7 @@ Si.
 
 
 **¿Dispone de algún sistema de seguridad en el intercambio de objetos?**
-Si.
+No.
 
 
 **¿Se puede saltar?**
@@ -183,7 +176,7 @@ Si.
 
 
 **¿Se puede dormir?**
-No.
+Si.
 
 
 **¿Se puede teletransportar?**
@@ -203,15 +196,15 @@ Si.
 
 
 **¿Dispone de NPC's?**
-Si, creados mediante script.
+Si.
 
 
 **¿De qué modo se almacenan los diálogos de los NPC's?**
-Se almacenan en el script que los crea.
+En la base de datos del servidor.
 
 
 **¿Pueden añadirse/modificarse nuevos diálogos en tiempo de ejecución?**
-Si.
+No. Requiere reiniciar el servidor.
 
 
 **¿Dispone de sistema de registro y login?**
@@ -223,31 +216,31 @@ Si.
 
 
 **¿Personajes predeterminados?**
-Si, varios modelos con versiones masculino/femenino.
+Si.
 
 
 **¿Aspecto de personajes personalizables?**
-Si, tanto en rasgos físicos como en ropa.
+Si.
 
 
 **¿Puede asociar el usuario una imagen a su cuenta de usuario/avatar?**
-Puede ser asociada a la ropa o a la interfaz del usuario.
+Posibilidad de modificar el interfaz.
 
 
 **¿Dispone de un sistema de rango o experiencia?**
-Si, sistemas de grupos.
+Si.
 
 
 **¿Dispone de retos, misiones...?**
-Si, creables por script.
+Si.
 
 
 **¿De qué forma se almacenan los retos, misiones... ?**
-En el script que los implementa.
+En la base de datos del servidor.
 
 
 **¿Se pueden añadir/borrar retos, misiones... en tiempo real?**
-Si.
+No. Requiere reiniciar el servidor.
 
 
 **¿Se puede expulsar a un usuario del juego?**
@@ -255,11 +248,11 @@ Si.
 
 
 **¿Se pueden añadir/borrar estancias en tiempo real?**
-Si.
+No.
 
 
 **¿De qué forma se almacenan las estancias?**
-MySQL.
+Mediante imágenes .png.
 
 
 **¿Se pueden añadir/borrar objetos en tiempo real?**
@@ -267,11 +260,11 @@ Si.
 
 
 **¿De qué forma se almacenan los objetos?**
-MySQL.
+Base de datos MySQL en el servidor.
 
 
 **¿Se puede limitar el número de usuarios por estancia?**
-Si, mediante script.
+No limitado.
 
 
 **¿Se pueden conocer los usuarios conectados?**
@@ -279,7 +272,7 @@ Si.
 
 
 **¿Dispone de sistema de administración propio?**
-Si, mediante comandos en el servidor.
+Si, mediante comandos.
 
 
 **¿Dispone de sistema de log?**
@@ -287,41 +280,8 @@ Si.
 
 
 **¿Por usuario?¿Por estancia?¿Por mundo?**
-Por región.
+Por usuario y por servidor.
 
-<a name="Pantallazos"/> 
-Pantallazos
-=
-                    
-
-|[Image:Snapshot_001.png|] ()
-
- 
-|-
-| 
-Este pantallazo es de nuestro servidor
-
- 
-|-
-| 
-[Image:Superenosgrid1.png|] ()
-
- 
-|-
-| 
-Este pantallazo es en una de las regiones de OSGrid
-
- 
-|-
-| 
-[Image:Superyrachelensecondconsultar.png|] ()
-
- 
-|-
-| 
-Otro pantallazo en un servidor en la LAN
-
- 
 
 <br>
 
