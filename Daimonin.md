@@ -1,10 +1,8 @@
-  De WikiForja   Saltar a [navegación](#), [búsqueda](#) 
-** Segundo motor grafico y cliente/servidor analizado como candidato para la base del juego.**
+
+**Segundo motor grafico y cliente/servidor analizado como candidato para la base del juego.**
 
  
-{| border="1"
-|-
-|
+
 Tabla de contenidos
 ==
 
