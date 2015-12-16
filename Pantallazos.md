@@ -31,7 +31,7 @@ Jugando (Actualizacion)
 [[Image:400px-Gg_1.png|]][[Image:400px-Gg_2.png|]] [[Image:400px-Gg_3.png|]][[Image:400px-Gg_4.png|]]
 
  <a name="Cambiando"/>
-Cambiando tu 
+Cambiando tu Jugador
 ===
  
 [[Image:400px-Avatarhair.png|]][[Image:400px-Avatarnina.png|]] [[Image:400px-Avatarshirt.png|]][[Image:400px-Avatarfaceupload.png|]]
