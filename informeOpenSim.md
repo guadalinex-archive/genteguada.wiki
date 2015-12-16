@@ -1,5 +1,6 @@
   
-Tabla de contenidos==
+Tabla de contenidos
+==
 * [1 Introducción](#Introduccion)
 * [2 Gráficos](#Graficos)
 * [3 Sonido](#Sonido)
