@@ -28,7 +28,7 @@ Desarrollo
 * [Requisitos](https://github.com/junta-de-andalucia/genteguada/wiki/requisitos) iniciales
 * [Planificación](https://github.com/junta-de-andalucia/genteguada/wiki/planificacion) y detalle de los requisitos iniciales
 * [Resumen del desarrollo](https://github.com/junta-de-andalucia/genteguada/wiki/resumenDesarrollo) y detalle de los requisitos iniciales
-* [Tests motores de juegos](https://github.com/junta-de-andalucia/genteguada/wiki/resumenDesarrollo)
+* [Tests motores de juegos](https://github.com/junta-de-andalucia/genteguada/wiki/testMotoresJuegos)
 * [Informe motores de juegos](https://github.com/junta-de-andalucia/genteguada/wiki/informeMotoresJuegos)
 * [Bocetos y Modelos 3D](https://github.com/junta-de-andalucia/genteguada/wiki/bocetosModelos3D)
 * [Librería de eventos distribuidos](https://github.com/junta-de-andalucia/genteguada/wiki/libreriaEventosDistribuidos)
