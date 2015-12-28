@@ -24,7 +24,7 @@ Si tienes alguna duda, [consúltanos](http://www.guadalinex.org/contacto)
 <a name="Desarrollo"/>
 Desarrollo
 =
- [[Image:500px-Gg_1.png|Ejemplo de habitación]] 
+![](http://forja.guadalinex.org/mediawiki/images/thumb/4/44/Gg_1.png/500px-Gg_1.png)
 * [Requisitos](https://github.com/junta-de-andalucia/genteguada/wiki/requisitos) iniciales
 * [Planificación](https://github.com/junta-de-andalucia/genteguada/wiki/planificacion) y detalle de los requisitos iniciales
 * [Resumen del desarrollo](https://github.com/junta-de-andalucia/genteguada/wiki/resumenDesarrollo) y detalle de los requisitos iniciales
